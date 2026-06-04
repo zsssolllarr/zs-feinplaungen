@@ -1,0 +1,5 @@
+Diese Version sendet die komplette Feinplanung zuverlässig als Zusammenfassung an Jotform.
+Datei-Uploads werden in dieser stabilen Version als Dateinamen in der Zusammenfassung übergeben.
+Netlify Environment Variables:
+JOTFORM_API_KEY
+JOTFORM_FORM_ID
